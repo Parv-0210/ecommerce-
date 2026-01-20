@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ecommerce-backend
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ecommerce_db
+      auto-index-creation: true
+
+# Razorpay Configuration
+razorpay:
+  key:
+    id: ${rzp_test_S67YuJbQpj6Qov}
+    secret: ${1ZJIkgIKvqHdwAoEZN4b5Bh1}
+  webhook:
+    secret: ${RAZORPAY_WEBHOOK_SECRET:your_razorpay_webhook_secret}
+
